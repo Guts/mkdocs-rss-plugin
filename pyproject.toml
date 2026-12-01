@@ -63,7 +63,7 @@ properdocs = ["properdocs>=1.6.7,<2"]
 test = [
     "feedparser>=6.0.12,<6.1",
     "jsonfeed-util>=1.2,<2",
-    "mkdocs-material[imaging]>=9.7,<9.8",
+    "mkdocs-material[imaging]>=9.7,<9.9",
     "mkdocs-materialx[imaging]>=10.1.3,<11",
     "properdocs>=1.6.7,<2",
     "properdocs-theme-mkdocs>=1.6.5,<2",
